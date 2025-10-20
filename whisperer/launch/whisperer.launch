@@ -1,0 +1,5 @@
+<launch>
+  <!-- Start Whisper node -->
+  <node name="whisper_node" pkg="whisperer" type="whisper_node.py" output="screen" />
+  <!--<node name="mic_node" pkg="whisperer" type="mic_node.py" output="screen" />-->
+</launch>
